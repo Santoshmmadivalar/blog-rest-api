@@ -1,0 +1,23 @@
+{
+  "name": "blog-rest-api",
+  "version": "1.0.0",
+  "description": "A REST API for managing blog posts with CRUD operations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "blog",
+    "rest",
+    "api",
+    "crud",
+    "express",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
