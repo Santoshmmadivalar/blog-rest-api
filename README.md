@@ -17,6 +17,8 @@ This Blog REST API allows users to create, read, update, and delete blog posts t
 - **Error Handling**: Comprehensive error handling with meaningful messages
 - **In-Memory Storage**: Uses in-memory array for data storage
 
+  ---
+
 ## Technologies Used
 
 - **Node.js**: JavaScript runtime environment
